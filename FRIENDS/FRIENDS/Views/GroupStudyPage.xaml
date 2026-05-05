@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="FRIENDS.Views.GroupStudyPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Group Study">
+
+    <VerticalStackLayout Padding="24" Spacing="16">
+
+        <Label Text="Group Study Module (Static Demo)"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Entry Placeholder="Group Name" />
+        <Entry Placeholder="Subject" />
+        <Entry Placeholder="Members (comma-separated)" />
+
+        <Button Text="Save" IsEnabled="False"
+                BackgroundColor="#B0BEC5"
+                TextColor="White" />
+
+    </VerticalStackLayout>
+</ContentPage>

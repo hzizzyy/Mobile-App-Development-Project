@@ -1,0 +1,93 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>FRIENDS</name>
+    </assembly>
+    <members>
+        <member name="T:FRIENDS.ViewModels.FriendManagerViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.Friends">
+            <inheritdoc cref="F:FRIENDS.ViewModels.FriendManagerViewModel.friends"/>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.Name">
+            <inheritdoc cref="F:FRIENDS.ViewModels.FriendManagerViewModel.name"/>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.Interests">
+            <inheritdoc cref="F:FRIENDS.ViewModels.FriendManagerViewModel.interests"/>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.Phone">
+            <inheritdoc cref="F:FRIENDS.ViewModels.FriendManagerViewModel.phone"/>
+        </member>
+        <member name="F:FRIENDS.ViewModels.FriendManagerViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:FRIENDS.ViewModels.FriendManagerViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:FRIENDS.ViewModels.FriendManagerViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="F:FRIENDS.ViewModels.FriendManagerViewModel.editCommand">
+            <summary>The backing field for <see cref="P:FRIENDS.ViewModels.FriendManagerViewModel.EditCommand"/>.</summary>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.EditCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:FRIENDS.ViewModels.FriendManagerViewModel.Edit(FRIENDS.Models.Friend)"/>.</summary>
+        </member>
+        <member name="F:FRIENDS.ViewModels.FriendManagerViewModel.deleteCommand">
+            <summary>The backing field for <see cref="P:FRIENDS.ViewModels.FriendManagerViewModel.DeleteCommand"/>.</summary>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.DeleteCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:FRIENDS.ViewModels.FriendManagerViewModel.DeleteAsync(FRIENDS.Models.Friend)"/>.</summary>
+        </member>
+        <member name="F:FRIENDS.ViewModels.FriendManagerViewModel.clearFormCommand">
+            <summary>The backing field for <see cref="P:FRIENDS.ViewModels.FriendManagerViewModel.ClearFormCommand"/>.</summary>
+        </member>
+        <member name="P:FRIENDS.ViewModels.FriendManagerViewModel.ClearFormCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:FRIENDS.ViewModels.FriendManagerViewModel.ClearForm"/>.</summary>
+        </member>
+        <member name="T:FRIENDS.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Friends">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Friends" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Interests">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Interests" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Phone">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Phone" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Friends">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Friends" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Interests">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Interests" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Phone">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Phone" generated properties.</summary>
+        </member>
+    </members>
+</doc>

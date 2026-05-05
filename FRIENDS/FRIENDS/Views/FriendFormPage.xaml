@@ -1,0 +1,20 @@
+<ContentPage
+    x:Class="FRIENDS.Views.FriendFormPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Add Friend">
+
+    <VerticalStackLayout Padding="24" Spacing="16">
+
+        <Entry Placeholder="Name" />
+        <Entry Placeholder="Interests (comma-sep)" />
+        <Entry Placeholder="Phone" Keyboard="Telephone" />
+
+        <!-- Disabled button to indicate mock-up -->
+        <Button Text="Save"
+                IsEnabled="False"
+                BackgroundColor="#B0BEC5"
+                TextColor="White" />
+
+    </VerticalStackLayout>
+</ContentPage>

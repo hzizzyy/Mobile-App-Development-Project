@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="FRIENDS.Views.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="FRIENDS">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="18">
+
+            <!-- App title -->
+            <Label Text="FRIENDS CONNECT 💙"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <!-- Friend Manager -->
+            <Frame BackgroundColor="#E0F7FA" Padding="16" CornerRadius="12">
+                <Label Text="👥 Friend Manager" FontSize="20">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer
+                            Command="{Binding NavigateCommand}"
+                            CommandParameter="FriendForm" />
+                    </Label.GestureRecognizers>
+                </Label>
+            </Frame>
+
+            <!-- Events -->
+            <Frame BackgroundColor="#FFF3E0" Padding="16" CornerRadius="12">
+                <Label Text="🗓️ Events" FontSize="20">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer
+                            Command="{Binding NavigateCommand}"
+                            CommandParameter="EventForm" />
+                    </Label.GestureRecognizers>
+                </Label>
+            </Frame>
+
+            <!-- Memory Vault -->
+            <Frame BackgroundColor="#F3E5F5" Padding="16" CornerRadius="12">
+                <Label Text="📸 Memory Vault" FontSize="20">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer
+                            Command="{Binding NavigateCommand}"
+                            CommandParameter="MemoryForm" />
+                    </Label.GestureRecognizers>
+                </Label>
+            </Frame>
+
+            <!-- Group Study  (NEW) -->
+            <Frame BackgroundColor="#E8F5E9" Padding="16" CornerRadius="12">
+                <Label Text="📚 Group Study" FontSize="20">
+                    <Label.GestureRecognizers>
+                        <TapGestureRecognizer
+                            Command="{Binding NavigateCommand}"
+                            CommandParameter="GroupStudy" />
+                    </Label.GestureRecognizers>
+                </Label>
+            </Frame>
+
+            
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
